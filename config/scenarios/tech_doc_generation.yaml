@@ -1,0 +1,20 @@
+# 技术文档生成场景
+description: 根据技术主题生成结构完整、内容准确的技术文档
+tools:
+  - web_search
+  - http_fetch
+  - knowledge_query
+  - file_write
+  - code_exec
+validation:
+  completeness: 需包含原理、架构、用法示例、注意事项
+  accuracy: 技术细节应正确,代码示例应可运行
+  structure: 文档需含标题层级、代码块、示例
+  min_score: 3
+output_structure: |
+  1. 概述
+  2. 核心原理
+  3. 架构设计
+  4. 使用方法与代码示例
+  5. 最佳实践与注意事项
+  6. 总结

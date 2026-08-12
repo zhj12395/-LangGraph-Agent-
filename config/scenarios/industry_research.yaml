@@ -1,0 +1,18 @@
+# 行业调研场景
+description: 针对某行业进行市场规模、竞争格局、趋势分析的综合调研报告
+tools:
+  - web_search
+  - http_fetch
+  - knowledge_query
+  - file_write
+validation:
+  completeness: 需涵盖市场规模、主要玩家、竞争格局、发展趋势四方面
+  accuracy: 数据需注明来源,避免过时或臆测
+  structure: 报告需含摘要、正文分章节、结论建议
+  min_score: 3
+output_structure: |
+  1. 行业概览与市场规模
+  2. 主要参与者与竞争格局
+  3. 发展趋势与驱动因素
+  4. 风险与机会
+  5. 结论与建议

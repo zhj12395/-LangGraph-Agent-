@@ -1,0 +1,19 @@
+# Secrets
+.env
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+# Vector store / persistence
+.chroma/
+*.sqlite3
+# Outputs
+outputs/
+# IDE
+.vscode/
+.idea/
+# OS
+.DS_Store
+Thumbs.db

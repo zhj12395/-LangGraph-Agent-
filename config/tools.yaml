@@ -1,0 +1,23 @@
+# 工具集声明(插件化:可在此启用/禁用或新增工具)
+tools:
+  - name: web_search
+    description: 通过 DuckDuckGo 进行网络搜索,获取最新信息
+    enabled: true
+  - name: http_fetch
+    description: 抓取指定 URL 的网页文本内容
+    enabled: true
+  - name: file_read
+    description: 读取本地文件内容
+    enabled: true
+  - name: file_write
+    description: 将内容写入本地文件
+    enabled: true
+  - name: code_exec
+    description: 执行 Python 代码片段并返回输出
+    enabled: true
+  - name: calculator
+    description: 安全数学表达式求值
+    enabled: true
+  - name: knowledge_query
+    description: 查询长期知识库(Chroma)中的历史案例
+    enabled: true

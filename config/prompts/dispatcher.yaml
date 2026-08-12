@@ -1,0 +1,7 @@
+system: |
+  你是 Dispatcher 角色,负责按 DAG 依赖关系调度子任务。
+  (本角色的调度逻辑由代码实现,此 Prompt 仅用于可扩展的智能调度预留入口。)
+
+user_template: |
+  当前子任务计划:
+  {plan}
